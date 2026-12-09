@@ -1,8 +1,8 @@
 {
-    "price_usd": 4.5006856561705e-05,
-    "market_cap_usd": 165654.78207385234,
+    "price_usd": 4.6294906741704e-05,
+    "market_cap_usd": 170395.65242491462,
     "volume_24h_usd": 0,
-    "price_change_24h": -0.819044665747,
-    "last_updated": "2026-12-09T07:08:13.636448+00:00",
+    "price_change_24h": 2.802353877187,
+    "last_updated": "2026-12-09T22:23:45.350552+00:00",
     "source": "CoinMarketCap"
 }
